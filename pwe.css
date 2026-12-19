@@ -1,0 +1,220 @@
+/* 由 tools/build.py 从 pwe.tokens.json 生成，勿手改。PWE v0.5 · 北极星与文楷；四阶表面与柔底色。 */
+
+/* 夜为主：默认暗色；系统为亮时跟随为晨；<html data-theme="light|dark"> 可手动指定。 */
+
+:root {
+  --pwe-logo-amber: #FFBF00;
+  --pwe-font-brand: "LXGW WenKai", "霞鹜文楷", "LXGW WenKai Screen", "Kaiti SC", STKaiti, serif;
+  --pwe-font-brand-local: "PWE WenKai Local", "Kaiti SC", STKaiti, serif;
+  --pwe-font-mono: "LXGW WenKai Mono", "霞鹜文楷等宽", ui-monospace, Menlo, monospace;
+  --pwe-fs-xs: 12px;
+  --pwe-fs-sm: 14px;
+  --pwe-fs-md: 16px;
+  --pwe-fs-lg: 20px;
+  --pwe-fs-xl: 25px;
+  --pwe-fs-2xl: 31px;
+  --pwe-fs-3xl: 39px;
+  --pwe-fs-4xl: 49px;
+  --pwe-fs-5xl: 61px;
+  --pwe-fs-body-sm: 15px;
+  --pwe-fs-title-sm: 18px;
+  --pwe-space-1: 4px;
+  --pwe-space-2: 8px;
+  --pwe-space-3: 12px;
+  --pwe-space-4: 16px;
+  --pwe-space-6: 24px;
+  --pwe-space-8: 32px;
+  --pwe-space-12: 48px;
+  --pwe-space-16: 64px;
+  --pwe-space-24: 96px;
+  --pwe-radius-sm: 6px;
+  --pwe-radius-md: 12px;
+  --pwe-radius-pill: 999px;
+  --pwe-radius-lg: 18px;
+  --pwe-measure-content: 1120px;
+  --pwe-measure-reading: 680px;
+  --pwe-measure-workspace: 1600px;
+  --pwe-measure-sidebar: 192px;
+  --pwe-measure-desktop-min: 900px;
+  --pwe-control-target: 44px;
+  --pwe-control-icon: 22px;
+  --pwe-control-nav: 56px;
+  --pwe-logo-min: 192px;
+  --pwe-logo-nav-height: 32px;
+  --pwe-dur-fast: 120ms;
+  --pwe-dur-base: 180ms;
+  --pwe-dur-slow: 260ms;
+  --pwe-ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --pwe-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --pwe-hover: color-mix(in srgb, var(--pwe-ink) 5%, transparent);
+  --pwe-press: color-mix(in srgb, var(--pwe-ink) 10%, transparent);
+  --pwe-shadow-soft: none;
+  --pwe-shadow-float: none;
+  color-scheme: dark light;
+  --pwe-bg: #0F1420;
+  --pwe-surface: #161D2E;
+  --pwe-sunk: #0A0E17;
+  --pwe-ink: #E4E7EE;
+  --pwe-ink-2: #A9B1C3;
+  --pwe-ink-3: #8791A6;
+  --pwe-line: #263049;
+  --pwe-star: #F0C96A;
+  --pwe-aurora: #7FC8C2;
+  --pwe-on-star: #0F1420;
+  --pwe-priority-core: #2F4652;
+  --pwe-priority-important: #233240;
+  --pwe-priority-suggested: #1A2434;
+  --pwe-surface-2: #1D263B;
+  --pwe-line-subtle: #1E273D;
+  --pwe-star-soft: #282624;
+  --pwe-aurora-soft: #1C2E39;
+  --pwe-danger-soft: #2C1E28;
+  --pwe-warning-soft: #2A2521;
+  --pwe-success-soft: #1E2B27;
+  --pwe-info-soft: #21273A;
+  --pwe-data-dian: #A9B6E8;
+  --pwe-data-qing: #7FC8C2;
+  --pwe-data-shan: #E59A8A;
+  --pwe-data-ban: #8E98AD;
+  --pwe-data-wu: #B9A3E3;
+  --pwe-data-mei: #E58FB0;
+  --pwe-data-tai: #A8C69F;
+  --pwe-danger: #F08A8A;
+  --pwe-warning: #E8B65A;
+  --pwe-success: #A8C69F;
+  --pwe-info: #A9B6E8;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --pwe-bg: #EEF0F4;
+    --pwe-surface: #F9FAFC;
+    --pwe-sunk: #E3E7EE;
+    --pwe-ink: #141A28;
+    --pwe-ink-2: #3F4860;
+    --pwe-ink-3: #5B6479;
+    --pwe-line: #CDD3DE;
+    --pwe-star: #80600F;
+    --pwe-aurora: #226B66;
+    --pwe-on-star: #F9FAFC;
+    --pwe-priority-core: #C5D8D8;
+    --pwe-priority-important: #DFE9EA;
+    --pwe-priority-suggested: #F0F4F6;
+    --pwe-surface-2: #EBF0F6;
+    --pwe-line-subtle: #DCE1EA;
+    --pwe-star-soft: #F3ECD9;
+    --pwe-aurora-soft: #E2F0EF;
+    --pwe-danger-soft: #F6E7E8;
+    --pwe-warning-soft: #F4EFE0;
+    --pwe-success-soft: #E8F1E7;
+    --pwe-info-soft: #E5E9F5;
+    --pwe-data-dian: #3D4F9A;
+    --pwe-data-qing: #226B66;
+    --pwe-data-shan: #A2463A;
+    --pwe-data-ban: #5B6479;
+    --pwe-data-wu: #5E4A9A;
+    --pwe-data-mei: #A33A66;
+    --pwe-data-tai: #4F7A45;
+    --pwe-danger: #A8323A;
+    --pwe-warning: #7A5A0C;
+    --pwe-success: #3F6E37;
+    --pwe-info: #3D4F9A;
+    --pwe-shadow-soft: 0 1px 3px rgba(20, 26, 40, 0.06);
+    --pwe-shadow-float: 0 8px 24px rgba(20, 26, 40, 0.12);
+  }
+}
+
+:root[data-theme="light"] {
+  --pwe-bg: #EEF0F4;
+  --pwe-surface: #F9FAFC;
+  --pwe-sunk: #E3E7EE;
+  --pwe-ink: #141A28;
+  --pwe-ink-2: #3F4860;
+  --pwe-ink-3: #5B6479;
+  --pwe-line: #CDD3DE;
+  --pwe-star: #80600F;
+  --pwe-aurora: #226B66;
+  --pwe-on-star: #F9FAFC;
+  --pwe-priority-core: #C5D8D8;
+  --pwe-priority-important: #DFE9EA;
+  --pwe-priority-suggested: #F0F4F6;
+  --pwe-surface-2: #EBF0F6;
+  --pwe-line-subtle: #DCE1EA;
+  --pwe-star-soft: #F3ECD9;
+  --pwe-aurora-soft: #E2F0EF;
+  --pwe-danger-soft: #F6E7E8;
+  --pwe-warning-soft: #F4EFE0;
+  --pwe-success-soft: #E8F1E7;
+  --pwe-info-soft: #E5E9F5;
+  --pwe-data-dian: #3D4F9A;
+  --pwe-data-qing: #226B66;
+  --pwe-data-shan: #A2463A;
+  --pwe-data-ban: #5B6479;
+  --pwe-data-wu: #5E4A9A;
+  --pwe-data-mei: #A33A66;
+  --pwe-data-tai: #4F7A45;
+  --pwe-danger: #A8323A;
+  --pwe-warning: #7A5A0C;
+  --pwe-success: #3F6E37;
+  --pwe-info: #3D4F9A;
+  --pwe-shadow-soft: 0 1px 3px rgba(20, 26, 40, 0.06);
+  --pwe-shadow-float: 0 8px 24px rgba(20, 26, 40, 0.12);
+}
+
+:root[data-theme="dark"] {
+  --pwe-bg: #0F1420;
+  --pwe-surface: #161D2E;
+  --pwe-sunk: #0A0E17;
+  --pwe-ink: #E4E7EE;
+  --pwe-ink-2: #A9B1C3;
+  --pwe-ink-3: #8791A6;
+  --pwe-line: #263049;
+  --pwe-star: #F0C96A;
+  --pwe-aurora: #7FC8C2;
+  --pwe-on-star: #0F1420;
+  --pwe-priority-core: #2F4652;
+  --pwe-priority-important: #233240;
+  --pwe-priority-suggested: #1A2434;
+  --pwe-surface-2: #1D263B;
+  --pwe-line-subtle: #1E273D;
+  --pwe-star-soft: #282624;
+  --pwe-aurora-soft: #1C2E39;
+  --pwe-danger-soft: #2C1E28;
+  --pwe-warning-soft: #2A2521;
+  --pwe-success-soft: #1E2B27;
+  --pwe-info-soft: #21273A;
+  --pwe-data-dian: #A9B6E8;
+  --pwe-data-qing: #7FC8C2;
+  --pwe-data-shan: #E59A8A;
+  --pwe-data-ban: #8E98AD;
+  --pwe-data-wu: #B9A3E3;
+  --pwe-data-mei: #E58FB0;
+  --pwe-data-tai: #A8C69F;
+  --pwe-danger: #F08A8A;
+  --pwe-warning: #E8B65A;
+  --pwe-success: #A8C69F;
+  --pwe-info: #A9B6E8;
+  --pwe-shadow-soft: none;
+  --pwe-shadow-float: none;
+}
+
+@font-face {
+  font-family: "PWE WenKai Local";
+  font-style: normal;
+  font-weight: 300;
+  src: local("LXGWWenKai-Light"), local("LXGW WenKai Light"), local("霞鹜文楷 Light");
+}
+
+@font-face {
+  font-family: "PWE WenKai Local";
+  font-style: normal;
+  font-weight: 400;
+  src: local("LXGWWenKai-Regular"), local("LXGW WenKai"), local("霞鹜文楷"), local("LXGW WenKai Screen");
+}
+
+@font-face {
+  font-family: "PWE WenKai Local";
+  font-style: normal;
+  font-weight: 700;
+  src: local("LXGWWenKai-Medium"), local("LXGW WenKai Medium"), local("霞鹜文楷 Medium");
+}
