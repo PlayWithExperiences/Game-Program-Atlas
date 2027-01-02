@@ -1,0 +1,455 @@
+/* PWE-Branding 共享基础组件真源 · 由 tools/sync-brand.py 分发，勿在下游手改 */
+/* v0.5 · 只用 --pwe-* 令牌；零 backdrop-filter；夜模式零阴影。标签先选语义 tone，再套 data-tone。 */
+
+/* ── 7 级标签 ───────────────────────────────────────────── */
+.pwe-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  max-width: 100%;
+  padding: 2px 9px;
+  border: 1px solid transparent;
+  border-radius: var(--pwe-radius-pill);
+  background: var(--pwe-surface-2);
+  color: var(--pwe-ink-2);
+  font-size: var(--pwe-fs-xs);
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.pwe-badge[data-tone="positive"] {
+  background: var(--pwe-success-soft);
+  color: var(--pwe-success);
+  border-color: color-mix(in srgb, var(--pwe-success) 34%, transparent);
+}
+
+.pwe-badge[data-tone="active"] {
+  background: var(--pwe-aurora-soft);
+  color: var(--pwe-aurora);
+  border-color: color-mix(in srgb, var(--pwe-aurora) 34%, transparent);
+}
+
+.pwe-badge[data-tone="info"] {
+  background: var(--pwe-info-soft);
+  color: var(--pwe-info);
+  border-color: color-mix(in srgb, var(--pwe-info) 34%, transparent);
+}
+
+.pwe-badge[data-tone="warning"] {
+  background: var(--pwe-warning-soft);
+  color: var(--pwe-warning);
+  border-color: color-mix(in srgb, var(--pwe-warning) 34%, transparent);
+}
+
+.pwe-badge[data-tone="danger"] {
+  background: var(--pwe-danger-soft);
+  color: var(--pwe-danger);
+  border-color: color-mix(in srgb, var(--pwe-danger) 34%, transparent);
+}
+
+.pwe-badge[data-tone="muted"] {
+  background: var(--pwe-surface-2);
+  color: var(--pwe-ink-3);
+  border-color: var(--pwe-line);
+}
+
+.pwe-badge[data-tone="focus"] {
+  background: var(--pwe-star-soft);
+  color: var(--pwe-star);
+  border-color: color-mix(in srgb, var(--pwe-star) 34%, transparent);
+}
+
+/* ── 4 级按钮 ───────────────────────────────────────────── */
+.pwe-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--pwe-space-2);
+  min-height: var(--pwe-control-target);
+  padding: 0 20px;
+  border: 1px solid transparent;
+  border-radius: var(--pwe-radius-pill);
+  background: transparent;
+  color: var(--pwe-ink-2);
+  font: inherit;
+  font-size: var(--pwe-fs-sm);
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color var(--pwe-dur-base) var(--pwe-ease-out),
+    background var(--pwe-dur-base) var(--pwe-ease-out),
+    border-color var(--pwe-dur-base) var(--pwe-ease-out);
+}
+
+.pwe-btn:focus-visible {
+  outline: 2px solid var(--pwe-aurora);
+  outline-offset: 2px;
+}
+
+.pwe-btn:disabled,
+.pwe-btn[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.pwe-btn[data-variant="primary"],
+.pwe-btn-primary {
+  background: var(--pwe-star);
+  border-color: var(--pwe-star);
+  color: var(--pwe-on-star);
+  font-weight: 700;
+}
+
+.pwe-btn[data-variant="primary"]:hover:not(:disabled),
+.pwe-btn-primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--pwe-star) 88%, var(--pwe-ink));
+  border-color: color-mix(in srgb, var(--pwe-star) 88%, var(--pwe-ink));
+}
+
+.pwe-btn[data-variant="secondary"],
+.pwe-btn-secondary {
+  background: var(--pwe-surface-2);
+  border-color: var(--pwe-line-subtle);
+  color: var(--pwe-ink);
+}
+
+.pwe-btn[data-variant="secondary"]:hover:not(:disabled),
+.pwe-btn-secondary:hover:not(:disabled) {
+  border-color: var(--pwe-aurora);
+}
+
+.pwe-btn[data-variant="ghost"],
+.pwe-btn-ghost {
+  background: transparent;
+  color: var(--pwe-ink-2);
+}
+
+.pwe-btn[data-variant="ghost"]:hover:not(:disabled),
+.pwe-btn-ghost:hover:not(:disabled) {
+  background: var(--pwe-aurora-soft);
+  color: var(--pwe-aurora);
+}
+
+.pwe-btn[data-variant="danger-soft"],
+.pwe-btn-danger-soft {
+  background: var(--pwe-danger-soft);
+  border-color: color-mix(in srgb, var(--pwe-danger) 28%, transparent);
+  color: var(--pwe-danger);
+}
+
+.pwe-btn[data-variant="danger-soft"]:hover:not(:disabled),
+.pwe-btn-danger-soft:hover:not(:disabled) {
+  border-color: var(--pwe-danger);
+}
+
+/* 桌面紧凑工具条可用 34px；只改高度，不改语法 */
+.pwe-btn.is-compact {
+  min-height: 34px;
+  padding: 0 14px;
+}
+
+/* ── 统一折叠 ───────────────────────────────────────────── */
+.pwe-disclosure {
+  display: block;
+  border: 1px solid var(--pwe-line-subtle);
+  border-radius: var(--pwe-radius-md);
+  background: var(--pwe-surface);
+  overflow: hidden;
+}
+
+.pwe-disclosure > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--pwe-space-3);
+  min-height: var(--pwe-control-target);
+  padding: 10px var(--pwe-space-4);
+  color: var(--pwe-ink-2);
+  font-size: var(--pwe-fs-sm);
+  cursor: pointer;
+  list-style: none;
+}
+
+.pwe-disclosure > summary::-webkit-details-marker {
+  display: none;
+}
+
+.pwe-disclosure > summary:hover {
+  color: var(--pwe-aurora);
+}
+
+/* 右侧 16px 细线 chevron；展开时旋转 180°（180ms） */
+.pwe-disclosure > summary::after {
+  content: "";
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg) scale(0.55);
+  transition: transform var(--pwe-dur-base) var(--pwe-ease-out);
+}
+
+.pwe-disclosure[open] > summary::after {
+  transform: rotate(-135deg) scale(0.55);
+}
+
+.pwe-disclosure-body {
+  padding: 0 var(--pwe-space-4) var(--pwe-space-4);
+  color: var(--pwe-ink-2);
+}
+
+/* ── 行内微折叠 ─────────────────────────────────────────── */
+/* 卡片内单行列表的补充说明：无边框、无底色，不产生第二层框。规格见 BRAND.md §7B.2。 */
+.pwe-disclosure-inline {
+  display: block;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--pwe-ink-2);
+}
+
+.pwe-disclosure-inline > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--pwe-space-1);
+  min-height: var(--pwe-control-target);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--pwe-ink-3);
+  font-size: var(--pwe-fs-xs);
+  line-height: 1.6;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pwe-disclosure-inline > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* 触屏不靠 hover 表达可点；只有支持 hover 的设备才升一级 */
+@media (hover: hover) {
+  .pwe-disclosure-inline > summary:hover {
+    color: var(--pwe-ink-2);
+  }
+}
+
+.pwe-disclosure-inline > summary:focus-visible {
+  outline: 2px solid var(--pwe-aurora);
+  outline-offset: -2px;
+}
+
+/* 紧跟摘要文字后 4px 的 12px 细线 chevron；初始朝右，展开转向 90° 朝下 */
+.pwe-disclosure-inline > summary::after {
+  content: "";
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  transform: rotate(45deg) scale(0.6);
+  transition: transform var(--pwe-dur-base) var(--pwe-ease-out);
+}
+
+.pwe-disclosure-inline[open] > summary::after {
+  transform: rotate(135deg) scale(0.6);
+}
+
+.pwe-disclosure-inline-body {
+  padding: var(--pwe-space-1) 0 var(--pwe-space-2);
+  color: var(--pwe-ink-2);
+  font-size: var(--pwe-fs-body-sm);
+}
+
+/* ── 内容淡入 ───────────────────────────────────────────── */
+/* 只用于一段内容首次出现（折叠展开、同一位置换新结果块）；不用于列表批量出现。 */
+@keyframes pwe-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.pwe-fade-in {
+  animation: pwe-fade-in var(--pwe-dur-base) var(--pwe-ease-out) both;
+}
+
+.pwe-disclosure[open] > .pwe-disclosure-body,
+.pwe-disclosure-inline[open] > .pwe-disclosure-inline-body {
+  animation: pwe-fade-in var(--pwe-dur-base) var(--pwe-ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pwe-disclosure > summary::after,
+  .pwe-disclosure-inline > summary::after {
+    transition: none;
+  }
+
+  .pwe-fade-in,
+  .pwe-disclosure[open] > .pwe-disclosure-body,
+  .pwe-disclosure-inline[open] > .pwe-disclosure-inline-body {
+    animation: none;
+  }
+}
+
+/* ── 加载 / 空态 / 错态三联 ─────────────────────────────── */
+.pwe-state-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pwe-space-2);
+  min-height: 168px;
+  padding: var(--pwe-space-4);
+  border: 1px solid var(--pwe-line-subtle);
+  border-radius: var(--pwe-radius-md);
+  background: var(--pwe-surface);
+  color: var(--pwe-ink);
+}
+
+.pwe-state-card[data-state="loading"] {
+  background: var(--pwe-surface);
+}
+
+.pwe-state-card[data-state="empty"] {
+  background: var(--pwe-surface-2);
+}
+
+.pwe-state-card[data-state="error"] {
+  background: var(--pwe-danger-soft);
+  border-color: color-mix(in srgb, var(--pwe-danger) 34%, transparent);
+  color: var(--pwe-danger);
+}
+
+.pwe-state-title {
+  margin: 0;
+  font-size: var(--pwe-fs-lg);
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.pwe-state-note {
+  margin: 0;
+  color: var(--pwe-ink-2);
+  font-size: var(--pwe-fs-sm);
+}
+
+.pwe-state-card[data-state="error"] .pwe-state-title,
+.pwe-state-card[data-state="error"] .pwe-state-note {
+  color: var(--pwe-danger);
+}
+
+.pwe-state-card .pwe-btn {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.pwe-state-spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--pwe-line);
+  border-top-color: var(--pwe-aurora);
+  border-radius: 50%;
+  animation: pwe-spin 1s linear infinite;
+}
+
+@keyframes pwe-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pwe-state-spinner {
+    animation: none;
+  }
+}
+
+/* ── 子品牌顶栏锁排 ─────────────────────────────────────── */
+/* 空间充足展示「[图形标] PWE | 子品牌名」；空间不足（<=640px 或加 .is-compact）隐藏 PWE 退化为「[图形标] | 子品牌名」。 */
+.pwe-subbrand {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  color: var(--pwe-ink);
+  text-decoration: none;
+  white-space: nowrap;
+  flex: none;
+}
+
+.pwe-subbrand-mark {
+  height: 28px;
+  width: auto;
+  display: block;
+  flex: none;
+}
+
+.pwe-subbrand-mark.is-light {
+  display: none;
+}
+
+:root[data-theme="light"] .pwe-subbrand-mark.is-dark {
+  display: none;
+}
+
+:root[data-theme="light"] .pwe-subbrand-mark.is-light {
+  display: block;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) .pwe-subbrand-mark.is-dark {
+    display: none;
+  }
+
+  :root:not([data-theme="dark"]) .pwe-subbrand-mark.is-light {
+    display: block;
+  }
+}
+
+.pwe-subbrand-parent {
+  margin-left: var(--pwe-space-2);
+  font-size: var(--pwe-fs-body-sm);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--pwe-ink);
+}
+
+.pwe-subbrand-sep {
+  display: inline-block;
+  width: 1px;
+  height: 17px;
+  margin: 0 var(--pwe-space-3);
+  background: var(--pwe-line);
+  flex: none;
+}
+
+.pwe-subbrand-name {
+  font-size: var(--pwe-fs-body-sm);
+  font-weight: 500;
+  line-height: 1;
+  color: var(--pwe-ink);
+}
+
+.pwe-subbrand.is-compact .pwe-subbrand-parent {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .pwe-subbrand-parent {
+    display: none;
+  }
+
+  .pwe-subbrand-mark {
+    height: 24px;
+  }
+
+  .pwe-subbrand-sep {
+    height: 15px;
+    margin: 0 var(--pwe-space-2);
+  }
+}
